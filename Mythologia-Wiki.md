@@ -7,6 +7,12 @@ PC플랫폼 3인칭 일자진행 RPG
 **개발 버전**: 2021.3.18f1  
 <br>
 
+## 협업 툴
+**GitHub** 🔗 https://github.com/taechomaeul/Team-Project/  
+**Notion** 🔗 [Notion Link](https://www.notion.so/Unity-a426a4c633884ff8a4596ed8ef6b34f3?pvs=4)
+<br>
+<br>
+
 ## 개발 기간
 **2023.05.30 ~ 2023.07.13 (45일)**  
 <br>
